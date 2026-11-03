@@ -1,7 +1,7 @@
 cask "proxyman" do
-  version "6.17.0"
-  sha256 "bbabca68d811faf8c67284adc73a6a9287e03d9db96f6ca3aa4f0116942fc05b"
-  url "http://parabrew.ooguy.com/81af99d2eb7b2d6547a4c2506e913f78.dmg"
+  version "26.4.0"
+  sha256 "1457dda37060c864bebd2169c906c11a23564c6576fd816759fef02350020d7f"
+  url "http://parabrew.ooguy.com/05f72f3a5dd75cd5e0c6786b7aaf8507.dmg"
   name "Proxyman"
   desc "Proxyman"
   homepage "https://github.com/paradox-sp/para-brew"
